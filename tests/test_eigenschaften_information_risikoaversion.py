@@ -122,7 +122,7 @@ def test_maximum_over_the_sure_payoff_is_at_the_certainty_equivalent_of_g():
 
 
 def test_maximum_of_the_curve_is_at_the_kipp_point_in_two_cases():
-    """Im Kapazitätsfall und im Fall G = +200/−50 liegt das Maximum der Kurve über ρ am Kipppunkt (gemessen in diesen zwei Fällen, nicht bewiesen)."""
+    """Im Kapazitätsfall und im Fall G = +200/−50 liegt das Maximum der Kurve über ρ am Kipppunkt (hier in diesen zwei Fällen nachgerechnet; die allgemeine Begründung für vollständige Information steht in der README, Befund 1)."""
     from scipy import optimize
     for case in (K.CAPACITY, K.Case(200.0, -50.0, 30.0, 0.5)):
         rs = K.rho_star(case)
